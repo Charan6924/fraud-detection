@@ -7,4 +7,4 @@ numpy==2.5.5
 joblib==1.6.0
 pydantic==2.14.4
 evidently==0.7.23
-boto3>=1.44.7
+boto3>=1.44.12
