@@ -7,17 +7,17 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "@aws-sdk/client-lambda": "^3.1178.0",
-    "@aws-sdk/client-dynamodb": "^3.1178.0",
-    "@aws-sdk/lib-dynamodb": "^3.1178.0",
+    "@aws-sdk/client-lambda": "^3.1193.0",
+    "@aws-sdk/client-dynamodb": "^3.1193.0",
+    "@aws-sdk/lib-dynamodb": "^3.1193.0",
     "core": "*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
   }
 }
